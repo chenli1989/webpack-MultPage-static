@@ -1,3 +1,5 @@
+
+
 ## 基于webpack的前端工程化开发之多页站点
 
 
@@ -28,6 +30,7 @@
     "css-loader": "^0.23.1",
     "extract-text-webpack-plugin": "^1.0.1",
     "file-loader": "^0.8.5",
+    "glob": "^7.0.3",
     "html-loader": "^0.4.3",
     "html-webpack-plugin": "^2.9.0",
     "jquery": "^1.12.0",
